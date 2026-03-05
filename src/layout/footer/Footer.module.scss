@@ -1,0 +1,44 @@
+.footer {
+  display: flex;
+  flex-direction: column; // Елементи один під одним (текст зверху, іконки знизу)
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 0;
+  background-color: #f5f5f5; // Світло-сірий фон
+  border-top: 1px solid #e8e8e8;
+  color: #595959;
+  gap: 1rem;
+  width: 100%;
+
+  .text {
+    font-size: 1rem;
+    font-weight: 500;
+  }
+
+  .socialLinks {
+    display: flex;
+    gap: 1.5rem; // Відстань між іконками
+    align-items: center;
+
+    a {
+      color: #8c8c8c;
+      font-size: 1.5rem; // Розмір іконок
+      transition: all 0.3s ease;
+      display: flex;
+      align-items: center;
+
+      &:hover {
+        transform: scale(1.2); // Збільшення при наведенні
+      }
+    }
+
+    // Окремі кольори для брендів при наведенні
+    .github:hover {
+      color: #24292e;
+    }
+
+    .youtube:hover {
+      color: #ff0000;
+    }
+  }
+}

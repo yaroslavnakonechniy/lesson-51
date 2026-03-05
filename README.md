@@ -1,4 +1,6 @@
-Uusing useMemo to filter posts by userId, using useCallback to pass props(function handleChange).
+
+Added icons to the project, toast notifications and react-idle-timer, after 30 seconds of inactivity from the posts page you will be redirected to the main page
+Using useMemo to filter posts by userId, using useCallback to pass props(function handleChange).
 
 Technologies 
 
@@ -33,6 +35,10 @@ Install project
     npm install
     npm i react-router-dom
     npm i axios
+    npm install react-icons --save
+    npm install react-toastify
+    npm i sass
+    npm install react-idle-timer
 
   Run dev server:
 
